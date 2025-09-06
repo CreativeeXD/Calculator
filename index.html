@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="upper">
+        <p class="res">0</p>
+    </div>
+    <div id="mid"></div>
+    <div id="lower">
+        <div id="num">
+            <div class="zero">
+                <button class="no" onclick="enter(7)">7</button>
+                <button class="no" onclick="enter(8)">8</button>
+                <button class="no" onclick="enter(9)">9</button>
+                <button class="no" onclick="enter(4)">4</button>
+                <button class="no" onclick="enter(5)">5</button>
+                <button class="no" onclick="enter(6)">6</button>
+                <button class="no" onclick="enter(1)">1</button>
+                <button class="no" onclick="enter(2)">2</button>
+                <button class="no" onclick="enter(3)">3</button>
+                <button class="no" id="cal" onclick="empty()">C</button>
+                <button class="no" id="zer" onclick="enter(0)">0</button>
+                <button class="no" id="kal" onclick="equal()">=</button>
+            </div>
+           <!-- <div id="zeroo"> 
+                 <button class="no" id="zer" onclick="enter(0)">0</button>
+                 <button class="no" id="zer" onclick="enter(0)">0</button>
+                <button class="no" id="zer" onclick="enter(0)">0</button>
+            </div>
+            -->
+        </div>
+        <div id="opr">
+            <button class="calc" onclick="operate('/')">/</button>
+            <button class="calc" onclick="operate('*')">*</button>
+            <button class="calc" onclick="operate('-')">-</button>
+            <button class="calc" onclick="operate('+')">+</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+body {
+    background-color: black;
+}
+
+.no {
+    border: none;
+    border-radius: 50px;
+    background-color: #171719;
+    color: #dfdfe1;
+    font-size: 40px;
+}
+
+.zero {
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px 100px;
+    gap: 10px;
+}
+
+#num {
+    width: 320px;
+}
+
+#zeroo {
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+
+#zer {
+    height: 100px;
+    width: 100px;
+}
+
+#lower {
+    display: flex;
+}
+
+#opr {
+    margin-left: 10px;
+    display: grid;
+    grid-template-columns: 100px;
+    grid-template-rows: 100px 100px 100px 100px;
+    gap: 10px;
+}
+
+.calc {
+    background-color: #919191;
+    border: none;
+    border-radius: 50px;
+    font-size: 40px;
+}
+
+#upper {
+    width: 410px;
+    height: 150px;
+    background-color: #26a716;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 30px 0 15px;   /* 30px right, 15px left padding */
+    border-radius: 10px;
+    overflow: hidden;         /* hide overflow, no scrollbar */
+    white-space: nowrap;      /* keep number in one line */
+}
+
+/* Number display inside #upper */
+#upper .res {
+    font-size: clamp(20px, 8vw, 50px);
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    user-select: none;
+}
+
+#mid {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    height: 1px;
+    width: 440px;
+    background-color: #919191;
+}
+
+#cal,
+#kal {
+    background-color: #26a716;
+}
